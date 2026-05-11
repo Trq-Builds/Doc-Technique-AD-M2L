@@ -382,3 +382,5 @@ WshNetwork.SetDefaultPrinter "\\serv-00\canon-v8"
 | Nommage | Groupes et dossiers : pas d'espace, pas d'accent, noms auto-descriptifs. |
 | Scripts `.bat` | Tester avec `pause` actif avant de le commenter. Valider dossier par dossier. |
 | `Refuser` | Ne jamais cocher cette case. L'absence du groupe dans les ACL est suffisante pour interdire l'accès. |
+
+---
