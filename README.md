@@ -71,6 +71,7 @@ graph LR
     style AD fill:#fff,stroke:#333
     style GLPI fill:#fff,stroke:#333
     style FOG fill:#fff,stroke:#333
+    
 ```
 
 ---
